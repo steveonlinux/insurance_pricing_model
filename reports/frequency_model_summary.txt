@@ -1,0 +1,30 @@
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:            claim_count   No. Observations:                 9600
+Model:                            GLM   Df Residuals:                     9585
+Model Family:                 Poisson   Df Model:                           14
+Link Function:                    Log   Scale:                          1.0000
+Method:                          IRLS   Log-Likelihood:                -3695.2
+Date:                Tue, 05 May 2026   Deviance:                       5049.4
+Time:                        10:37:14   Pearson chi2:                 9.60e+03
+No. Iterations:                     6   Pseudo R-squ. (CS):            0.01433
+Covariance Type:            nonrobust                                         
+==================================================================================================
+                                     coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------
+Intercept                         -2.5408      0.184    -13.795      0.000      -2.902      -2.180
+C(region)[T.Suburban]             -0.0396      0.085     -0.467      0.640      -0.206       0.127
+C(region)[T.Urban]                 0.3122      0.079      3.949      0.000       0.157       0.467
+C(vehicle_type)[T.Sedan]          -0.1895      0.069     -2.764      0.006      -0.324      -0.055
+C(vehicle_type)[T.Sports]          0.2907      0.102      2.842      0.004       0.090       0.491
+C(vehicle_type)[T.Truck]           0.0137      0.083      0.166      0.868      -0.148       0.175
+C(coverage)[T.Premium]             0.1689      0.079      2.150      0.032       0.015       0.323
+C(coverage)[T.Standard]            0.0591      0.066      0.895      0.371      -0.070       0.189
+C(credit_score_band)[T.Low]        0.2258      0.081      2.789      0.005       0.067       0.384
+C(credit_score_band)[T.Medium]     0.1208      0.070      1.722      0.085      -0.017       0.258
+age                               -0.0033      0.002     -1.598      0.110      -0.007       0.001
+vehicle_age                        0.0257      0.007      3.655      0.000       0.012       0.039
+vehicle_value                  -2.894e-06   2.21e-06     -1.307      0.191   -7.24e-06    1.45e-06
+annual_mileage                  3.116e-05   7.38e-06      4.223      0.000    1.67e-05    4.56e-05
+prior_claims                       0.3440      0.063      5.488      0.000       0.221       0.467
+==================================================================================================

@@ -1,0 +1,4 @@
+model,target,mae,rmse,deviance
+frequency_poisson_glm,claim_count,0.2185,0.3555,0.5175
+severity_gamma_glm,avg_claim_cost,3250.4457,4558.5601,0.5064
+combined_pure_premium,total_claim_cost,1323.2938,2626.6059,
